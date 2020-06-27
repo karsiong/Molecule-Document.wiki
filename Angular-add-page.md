@@ -1,3 +1,24 @@
+# ng generate
+Generates and/or modifies files based on a schematic.
+ng generate <schematic> [options]
+ng g <schematic> [options]
+## schematic
+* appShell
+* application
+* class
+* component
+* directive
+* enum
+* guard
+* interceptor
+* interface
+* library
+* module
+* pipe
+* service
+* serviceWorker
+* webWorker
+
 ## Create a feature module with routing
 Next, you’ll need a feature module with a component to route to. To make one, enter the following command in the terminal, where customers is the name of the feature module. The path for loading the customers feature modules is also customers because it is specified with the --route option:
 
