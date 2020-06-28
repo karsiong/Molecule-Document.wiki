@@ -8,7 +8,8 @@ Message
 
 Solution 1
 1. .\node_modules\typeorm\browser\driver\DriverFactory.js
-2. Delete unnecessary driver
+2. Delete unnecessary driver.
+
 Solution 2 (Typeorm lib switch case driver not handle properly)
 1. Add the connection type on `main.ts`
 
