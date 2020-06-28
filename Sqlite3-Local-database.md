@@ -23,4 +23,4 @@ Solution
 1. To .\node_modules\typeorm\browser\driver\react-native\ReactNativeDriver.js
 2. Delete content of `ReactNativeDriver.prototype.loadDependencies` function (Molucule project not using it)
 
-****Schma.ts must include in `tsconfig` and `tsconfig-serve` for the compiler found. eg: `"src/**/*.schma.ts"` **
+****Schma.ts must include in `tsconfig` and `tsconfig-serve` for the compiler found. eg: `"src/**/*.schma.ts"`.**
