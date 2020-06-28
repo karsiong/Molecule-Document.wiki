@@ -1,3 +1,5 @@
+[Angular Electron sqlite3 Install procedure](https://morioh.com/p/70e2077b4b8e)
+
 ### Typeorm Lib Bug
 
 Message
