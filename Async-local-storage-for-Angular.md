@@ -1,6 +1,18 @@
-# Advanced IndexedDB
+# Advanced IndexedDB For angular
 
 [Library page](https://www.npmjs.com/package/@ngx-pwa/local-storage)
+
+## Manual installation
+```shell
+# For Angular 10:
+npm install @ngx-pwa/local-storage@10
+
+# For Angular 9:
+npm install @ngx-pwa/local-storage@9
+
+# For Angular 8:
+npm install @ngx-pwa/local-storage@8
+```
 
 ****Do not use ng add to install, must use NPM with version 9 due to angular CLI use in this project**
 
