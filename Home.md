@@ -1,3 +1,13 @@
-Welcome to the Molecule-Document wiki!
+# Developer Document and Record
 
-# This is Developer document
+## PC Client (Molecule)
+
+
+## Staff Client 
+
+
+## Remote Server
+
+
+# User manual
+
