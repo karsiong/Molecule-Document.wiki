@@ -1,3 +1,5 @@
+## (abandon approach due to IPC not handle for non electron-forge CLI)
+
 [Angular Electron sqlite3 Install procedure](https://morioh.com/p/70e2077b4b8e)
 
 ### Typeorm Lib Bug
