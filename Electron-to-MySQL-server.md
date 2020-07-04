@@ -81,8 +81,14 @@ export class AppComponent {
 ****Issue timeout when connecting too long time**
 
 Temporary solution
-
 `Connect --> query --> connect.end`
+
+**Solution found**
+
+The issue is due to no port listening to TCP message, making remote function data flood then nodejs going to handle the error by resetting TCP connection (onread).
+
+It can be solve the issue by using asyn-await to clear the message.
+ 
 
 
 
