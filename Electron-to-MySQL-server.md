@@ -80,14 +80,16 @@ export class AppComponent {
 
 ****Issue timeout when connecting too long time**
 
-Temporary solution
-`Connect --> query --> connect.end`
-
 **Solution found**
 
-The issue is due to no port listening to TCP message, making remote function data flood then nodejs going to handle the error by resetting TCP connection (onread).
-
-It can be solve the issue by using asyn-await to clear the message.
+using pool connection with config
+```shell
+        connectTimeout  : 60 * 60 * 30000,
+        acquireTimeout  : 60 * 60 * 30000,
+        timeout         : 60 * 60 * 30000,
+````
+**It will happen again after hot reload due TCP connect overflood just recompile it**
+**if using a single connection, MySQL not support to idle it may need pulse connection setinterval and clearinterval**
  
 
 
