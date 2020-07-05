@@ -89,6 +89,7 @@ using pool connection with config
         timeout         : 60 * 60 * 30000,
 ````
 **It will happen again after hot reload due TCP connect overflood just recompile it**
+
 **if using a single connection, MySQL not support to idle it may need pulse connection setinterval and clearinterval**
  
 
