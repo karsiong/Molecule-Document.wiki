@@ -9,6 +9,7 @@ Angular keeps scanning these; angular does not know the data change
 
 ## Result
 **Expected**
+
 (Change) --> (load) --> (Show)
 
 **Reality**
@@ -23,7 +24,8 @@ We need to let angular know the data change and **FORCE** the data flow sequence
 
 `Async - Await` was used to solve this problem
 
-Example coding
+## Example coding
+
 **add**
 ```shell
   sql_add_header(name:string,title:string,addr:string,hp:string,email:string,bkn:string,ba:string){
