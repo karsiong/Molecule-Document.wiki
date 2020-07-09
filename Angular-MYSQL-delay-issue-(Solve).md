@@ -2,7 +2,7 @@
 After add and update on MySQL Angular does not show the data change.
 
 ## Reason
-Angular keeps scanning these; angular does know the data change
+Angular keeps scanning these; angular does not know the data change
 1. event
 2. async pipe
 3. on push
